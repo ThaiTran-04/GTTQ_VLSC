@@ -428,6 +428,7 @@
         }
 
         .bgh-cta-section {
+            position: relative;
             width: 100%;
             padding-bottom: 60px;
             background: #ffffff;
@@ -435,10 +436,23 @@
 
         .bgh-cta-image {
             display: block;
-            width: 80%;
-            max-width: 1200px;
+            width: 100%;
+            max-width: none;
             height: auto;
             margin: 0 auto;
+        }
+
+        .bgh-cta-register-link {
+            display: block;
+            width: 80%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .bgh-cta-register-link:focus-visible,
+        .bgh-registration-link:focus-visible {
+            outline: 3px solid #111111;
+            outline-offset: 3px;
         }
 
         .bgh-outcomes-section {
@@ -713,6 +727,7 @@
             color: #ffffff;
             font-size: 40px;
             font-weight: 900;
+            text-decoration: none;
             line-height: 1;
         }
 
@@ -906,7 +921,9 @@
     </section>
 
     <section class="bgh-cta-section" aria-label="Đăng ký tuyển sinh">
-        <img class="bgh-cta-image" src="./images/POP%20UP.png" alt="Bắt đầu hành trình 24 tháng bước ra thế giới — Đăng ký ngay hôm nay" loading="lazy">
+        <a class="bgh-cta-register-link" href="https://xettuyen.vanlangsaigon.edu.vn/" target="_blank" rel="noopener noreferrer" aria-label="Đăng ký ngay hôm nay">
+            <img class="bgh-cta-image" src="./images/POP%20UP.png" alt="Bắt đầu hành trình 24 tháng bước ra thế giới — Đăng ký ngay hôm nay" loading="lazy">
+        </a>
     </section>
 
     <section class="bgh-outcomes-section" aria-labelledby="bgh-outcomes-heading">
@@ -979,7 +996,7 @@
         <div class="bgh-registration-options">
             <div class="bgh-registration-card">
                 <p class="bgh-registration-card-label">Đăng ký trực tuyến (Online)</p>
-                <span class="bgh-registration-link">TẠI ĐÂY</span>
+                <a class="bgh-registration-link" href="https://xettuyen.vanlangsaigon.edu.vn/" target="_blank" rel="noopener noreferrer">TẠI ĐÂY</a>
             </div>
             <div class="bgh-registration-card">
                 <p class="bgh-registration-card-label">Đăng ký trực tiếp</p>
